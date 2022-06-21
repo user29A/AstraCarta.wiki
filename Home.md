@@ -7,7 +7,6 @@ The output is either a .csv file table or a FITS binary table (.fits) of the rel
 AstraCarta also facilitates automatic updating of catalogue right ascension and declination to a specific epoch date where proper motions are present. This is helpful for precise astrometry concerns.
 
 ## Mandatory Arguments
-**(Boolean) astracarta -ra double -dec double -fieldscale double -fieldwidthpix double -fieldheightpix double -maglimit double**
 
 ### -ra
 
