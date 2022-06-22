@@ -28,11 +28,11 @@ The width of the image field, units in image pixels.
 
 The height of the image field, units in image pixels.
 
+## Options
+
 ### -maglimit
 
 The magnitude in the default or specified filter below which to flag as valid sources for the output. Pass an unreasonably low magnitude (ex. 30) to save all sources.
-
-## Options
 
 ### -buffer
 
