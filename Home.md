@@ -113,3 +113,7 @@ Do not write an output file even when sources have been found. Useful if only wa
 ### -silent
 
 Do not output process milestones to command window. Default false.
+
+### -overwrite 
+
+Overwrite the output table/image if one is produced, instead of appending an instance number.
