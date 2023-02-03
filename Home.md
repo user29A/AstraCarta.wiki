@@ -38,6 +38,14 @@ The magnitude in the default or specified filter below which to flag as valid so
 
 A tolerance buffer surrounding the nominal field to expand the search query into. Units in arcminutes. This field can be negative, if one wishes to mitigate image padding in the query.
 
+### -offsetra
+
+Offset the center of the query region in right ascension. Units in arcminutes.
+
+### -offsetdec
+
+Offset the center of the query region in declination. Units in arcminutes.
+
 ### -shape
 
 Shape of field to query: "rectangle" (default) or "circle". Circle may only be used if pixwidth and pixheight are equal. Rectangle query uses a polygon query with corners defined by an ad-hoc WCS given the supplied field parameters, whereas circle uses a radius.
